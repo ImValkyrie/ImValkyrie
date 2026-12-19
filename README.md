@@ -1,4 +1,4 @@
-## Hi, I'm Ellen 👋
+## Hi, I'm Ellen 💜
 
 ### Front-end Development Student | Northern Norway
 
@@ -33,32 +33,67 @@ I enjoy combining design and development, solving problems and creating responsi
 
 ## Featured Projects
 
-### Everly – E-commerce Website
-An e-commerce website developed independently as my first-year exam project, using Vanilla JavaScript and REST APIs.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://imvalkyrie.github.io/Portfolio/assets/images/everly.webp" alt="Everly website preview" width="100%">
+      <h3>Everly</h3>
+      <p>A modern e-commerce website with product browsing, authentication, shopping cart and checkout.</p>
+      <img src="https://img.shields.io/badge/HTML-8250A0?style=flat-square" alt="HTML">
+      <img src="https://img.shields.io/badge/CSS-8250A0?style=flat-square" alt="CSS">
+      <img src="https://img.shields.io/badge/JavaScript-8250A0?style=flat-square" alt="JavaScript">
+      <img src="https://img.shields.io/badge/REST_API-8250A0?style=flat-square" alt="REST API">
+      <p>
+        <a href="https://github.com/ImValkyrie/Everly">Repository</a> |
+        <a href="https://imvalkyrie.github.io/Everly/">Live Demo</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://imvalkyrie.github.io/Portfolio/assets/images/rainy-days-javascript-webp.webp" alt="Rainy Days JavaScript preview" width="100%">
+      <h3>Rainy Days – JavaScript</h3>
+      <p>An e-commerce website featuring dynamic products, filtering and price sorting.</p>
+      <img src="https://img.shields.io/badge/HTML-8250A0?style=flat-square" alt="HTML">
+      <img src="https://img.shields.io/badge/CSS-8250A0?style=flat-square" alt="CSS">
+      <img src="https://img.shields.io/badge/JavaScript-8250A0?style=flat-square" alt="JavaScript">
+      <img src="https://img.shields.io/badge/REST_API-8250A0?style=flat-square" alt="REST API">
+      <p>
+        <a href="https://github.com/ImValkyrie/Rainydays-store">Repository</a> |
+        <a href="https://imvalkyrie.github.io/Rainydays-store/">Live Demo</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://imvalkyrie.github.io/Portfolio/assets/images/rainy-days-html-css.webp" alt="Rainy Days HTML and CSS preview" width="100%">
+      <h3>Rainy Days – HTML & CSS</h3>
+      <p>A responsive outdoor clothing website focusing on layout, navigation and user experience.</p>
+      <img src="https://img.shields.io/badge/HTML-8250A0?style=flat-square" alt="HTML">
+      <img src="https://img.shields.io/badge/CSS-8250A0?style=flat-square" alt="CSS">
+      <p>
+        <a href="https://github.com/ImValkyrie/html-css-ellenbirgitte">Repository</a> |
+        <a href="https://imvalkyrie.github.io/html-css-ellenbirgitte/">Live Demo</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://imvalkyrie.github.io/Portfolio/assets/images/community-science-museum.webp" alt="Community Science Museum preview" width="100%">
+      <h3>Community Science Museum</h3>
+      <p>A collaborative museum website focusing on accessibility, responsive design and engaging content.</p>
+      <img src="https://img.shields.io/badge/HTML-8250A0?style=flat-square" alt="HTML">
+      <img src="https://img.shields.io/badge/CSS-8250A0?style=flat-square" alt="CSS">
+      <p>
+        <a href="https://github.com/ImValkyrie/Semester-Project-1">Repository</a> |
+        <a href="https://imvalkyrie.github.io/Semester-Project-1/">Live Demo</a>
+      </p>
+    </td>
+  </tr>
+</table>
 
-Features include user authentication, product browsing, shopping cart and checkout functionality.
-
-[Repository](https://github.com/ImValkyrie/Everly) | [Live Demo](https://imvalkyrie.github.io/Everly/)
-
-### Rainy Days – HTML & CSS
-A responsive online store for outdoor clothing, built using HTML and CSS.
-
-[Repository](https://github.com/ImValkyrie/html-css-ellenbirgitte) | [Live Demo](https://imvalkyrie.github.io/html-css-ellenbirgitte/)
-
-### Rainy Days – JavaScript & API
-An interactive e-commerce website featuring API integration, product filtering, price sorting and shopping cart functionality.
-
-[Repository](https://github.com/ImValkyrie/Rainydays-store) | [Live Demo](https://imvalkyrie.github.io/Rainydays-store/)
-
-### Community Science Museum
-A collaborative project focused on responsive design, accessibility and creating an engaging website for a science museum.
-
-[Repository](https://github.com/ImValkyrie/Semester-Project-1) | [Live Demo](https://imvalkyrie.github.io/Semester-Project-1/)
 
 ## Let's Connect
 
 I'm always happy to connect with others who share an interest in front-end development, design and technology.
 
+- Portfolio: [View my portfolio](https://imvalkyrie.github.io/Portfolio/)
 - Email: [bitte_1992@hotmail.com](mailto:bitte_1992@hotmail.com)
 - Location: Northern Norway
 
